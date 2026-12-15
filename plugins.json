@@ -2,7 +2,7 @@
   {
         "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/ShakzzVerse.png",
         "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
-        "fileSize": 66295,
+        "fileSize": 70033,
         "status": 1,
         "language": "en",
         "authors": [
@@ -12,7 +12,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 63,
+        "version": 65,
         "internalName": "ShakzzVerse",
         "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
         "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/ShakzzVerse.cs3",
@@ -61,7 +61,7 @@
 	{
         "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/netflix.jpg",
         "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
-        "fileSize": 9047,
+        "fileSize": 95393,
         "status": 1,
         "language": "en",
         "authors": [
@@ -71,7 +71,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "NetMirror",
         "description": "Orginally called NetNaija Watch stream now",
         "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/Netmirror.cs3",
@@ -80,7 +80,7 @@
 	{
         "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/Viu.png",
         "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
-        "fileSize": 50657,
+        "fileSize": 51611,
         "status": 1,
         "language": "en",
         "authors": [
@@ -90,7 +90,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "Viu",
         "description": "Viu Philippines: Asian dramas, movies and shows with English subtitles.",
         "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/Viu.cs3",
@@ -99,14 +99,14 @@
 	 {
         "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/AniSuge.cs3",
         "status": 1,
-        "version": 1,
+        "version": 2,
         "name": "AniSuge",
         "internalName": "AniSuge",
         "authors": [
             "Shakzz"
         ],
         "description": "Anime from AniSuge with Sub and Dub support",
-        "fileSize": 70299,
+        "fileSize": 70321,
         "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
         "language": "en",
         "tvTypes": [
@@ -166,7 +166,7 @@
         "jarFileSize": 55663,
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
-        "fileSize": 31338,
+        "fileSize": 31334,
         "status": 1,
         "language": "en",
         "authors": [
@@ -177,7 +177,7 @@
             "Anime",
             "Cartoon"
         ],
-        "version": 7,
+        "version": 8,
         "internalName": "Animexin",
         "description": "Anime and Movies",
         "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/Animexin.cs3",
