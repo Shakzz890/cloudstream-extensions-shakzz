@@ -117,11 +117,31 @@
         "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/AniSuge.jpg",
         "apiVersion": 1
     },
+	{
+    "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/kissasian.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
+    "fileSize": 29823,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "shakzz05"
+    ],
+    "tvTypes": [
+      "Movie", 
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "KissAsian",
+    "description": "Watch Asain Drama all the time",
+    "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/KissAsian.cs3",
+    "name": "KissAsian"
+  },
   {
     "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/moviebox.jpg",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
-    "fileSize": 86248,
+    "fileSize": 87682,
     "status": 1,
     "language": "en",
     "authors": [
