@@ -141,7 +141,7 @@
     "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/moviebox.jpg",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
-    "fileSize": 87682,
+    "fileSize": 154701,
     "status": 1,
     "language": "en",
     "authors": [
@@ -151,11 +151,53 @@
       "Movie", 
       "TvSeries"
     ],
-    "version": 2,
+    "version": 5,
     "internalName": "MovieBox",
     "description": "MovieBox provider extension",
     "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/MovieBox.cs3",
     "name": "MovieBox"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/bilibili.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
+    "fileSize": 46262,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Shakzz"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 2,
+    "internalName": "BiliBiliProvider",
+    "description": "BiliBili TV anime, movies, series and videos, including Tagalog-dubbed titles.",
+    "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/BiliBiliProvider.cs3",
+    "name": "BiliBiliProvider"
+  },
+  {
+    "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/sportzx.jpg",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
+    "fileSize": 110479,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Shakzz"
+    ],
+    "tvTypes": [
+      "Live",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 38,
+    "internalName": "SportzxProvider",
+    "description": "SportzX live sports and match highlights.",
+    "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/SportzxProvider.cs3",
+    "name": "SportzxProvider"
   },
     {
         "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/kisskh.jpg",
