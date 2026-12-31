@@ -59,9 +59,9 @@
         "name": "WitAnime"
     },
 	{
-        "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/netflix.jpg",
+        "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/netnaija.png",
         "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
-        "fileSize": 95393,
+        "fileSize": 95373,
         "status": 1,
         "language": "en",
         "authors": [
@@ -71,9 +71,28 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 2,
+        "version": 3,
+        "internalName": "NetNaija",
+        "description": "NetNaija movies and series with multiple audio tracks and subtitles",
+        "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/NetNaija.cs3",
+        "name": "NetNaija"
+    },
+    {
+        "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/netflix.jpg",
+        "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
+        "fileSize": 39495,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Shakzz"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 15,
         "internalName": "NetMirror",
-        "description": "Orginally called NetNaija Watch stream now",
+        "description": "NetMirror movies and series from Netflix, Prime Video and Disney+ Hotstar",
         "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/Netmirror.cs3",
         "name": "NetMirror"
     },
