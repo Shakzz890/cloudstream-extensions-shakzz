@@ -180,7 +180,7 @@
     "iconUrl": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/main/icons/bilibili.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Shakzz890/cloudstream-extensions-shakzz",
-    "fileSize": 46262,
+    "fileSize": 50652,
     "status": 1,
     "language": "en",
     "authors": [
@@ -191,7 +191,7 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "BiliBiliProvider",
     "description": "BiliBili TV anime, movies, series and videos, including Tagalog-dubbed titles.",
     "url": "https://raw.githubusercontent.com/Shakzz890/cloudstream-extensions-shakzz/builds/BiliBiliProvider.cs3",
